@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="aXis">
+  <rect width="48" height="48" rx="7" fill="#171717"/>
+  <!-- perfil contínuo -->
+  <path d="M11.5 11.5 36.5 36.5" stroke="#B88A32" stroke-width="7.5" stroke-linecap="square"/>
+  <!-- perfil que cruza por cima, com folga no encaixe -->
+  <path d="M36.5 11.5 29.4 18.6" stroke="#D2AD5B" stroke-width="7.5" stroke-linecap="square"/>
+  <path d="M18.6 29.4 11.5 36.5" stroke="#D2AD5B" stroke-width="7.5" stroke-linecap="square"/>
+</svg>
