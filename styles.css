@@ -130,8 +130,7 @@ h1, h2, h3, h4 {
 /* ============================================================
    MARCA
    ============================================================ */
-.brand { display: inline-flex; align-items: center; gap: 0.6rem; }
-.brand__mark { width: 34px; height: 34px; flex: none; }
+.brand { display: inline-flex; align-items: center; }
 .brand__text {
   font-family: var(--font-head);
   font-weight: 500;
